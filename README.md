@@ -4,7 +4,7 @@
 
 我是 **TimeCraker**，一名专注解决实际问题的独立开发者。我熟练运用 AI Agent 辅助分析、开发和验证，主要做软件开发、实时联机系统调优和硬件原型设计。从方案设计到实现、部署和维护，我都亲手做。
 
-**[个人主站 ↗](https://asterforge.top)**　·　[完整作品](https://asterforge.top/explore#projects)　·　[邮件联系](mailto:timecraker@foxmail.com)
+**[个人主站 ↗](https://asterforge.top)**　·　[完整作品](https://asterforge.top/explore#projects)　·　[邮件联系](mailto:timecraker@foxmail.com)　·　[原创数字素材 · 爱发电](https://afdian.com/a/timecrakerstudio)
 
 ## 01 / 精选作品
 
